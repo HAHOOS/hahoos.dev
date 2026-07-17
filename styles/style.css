@@ -1,0 +1,82 @@
+body {
+  background-color: #ffac1c;
+  background-image: url(/images/apple_cat.png);
+  background-size: 86px;
+  background-clip: border-box;
+  background-repeat: repeat;
+  color: white;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: "Outfit", sans-serif;
+}
+
+h1 {
+  margin-bottom: 0.25em;
+}
+
+h4 {
+  margin-top: 0;
+  color: rgb(155, 155, 155);
+}
+
+p,
+button,
+a,
+label {
+  font-family: "Ubuntu", sans-serif;
+}
+
+#content-outer {
+  width: 100vw;
+  height: 100vh;
+  position: absolute;
+  top: 0;
+  left: 0;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+#content {
+  text-align: center;
+  padding: 1.5em 1.5em 1.5em 1.5em;
+  display: flex;
+  flex-flow: column;
+  align-items: center;
+  min-width: 30em;
+  max-width: 50vw;
+  width: 50vw;
+  background-color: rgb(50, 50, 50);
+  border-radius: 15px;
+  -webkit-border-radius: 15px;
+  -moz-border-radius: 15px;
+  -ms-border-radius: 15px;
+  -o-border-radius: 15px;
+  box-shadow: 10px 7.5px 7.5px rgb(30, 30, 30);
+  transition: 0.25s;
+  -webkit-transition: 0.25s;
+  -moz-transition: 0.25s;
+  -ms-transition: 0.25s;
+  -o-transition: 0.25s;
+}
+
+#content:hover {
+  box-shadow: 15px 10px 10px rgb(40, 40, 40);
+}
+
+#pfp {
+  width: 128px;
+  height: 128px;
+  border-radius: 50%;
+  -webkit-border-radius: 50%;
+  -moz-border-radius: 50%;
+  -ms-border-radius: 50%;
+  -o-border-radius: 50%;
+}
